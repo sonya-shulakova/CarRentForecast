@@ -49,6 +49,10 @@ endfunction()
 set(FLUTTER_MANAGED_DIR "${CMAKE_CURRENT_SOURCE_DIR}/flutter")
 add_subdirectory(${FLUTTER_MANAGED_DIR})
 
+# Сборка C++-ядра
+add_subdirectory("${CMAKE_CURRENT_SOURCE_DIR}/../../cpp/CarRentCore"
+                 "${CMAKE_CURRENT_BINARY_DIR}/CarRentCore")
+
 # Application build; see runner/CMakeLists.txt.
 add_subdirectory("runner")
 
